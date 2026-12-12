@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- A few cells from the field: every wall is a straight line, like the
+       homepage background. Terracotta to match the links. -->
+  <style>
+    path { fill: none; stroke: #b4552d; stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+    @media (prefers-color-scheme: dark) { path { stroke: #e08a5c; } }
+  </style>
+  <path d="M4 9 L14 4 L22 10 L19 19 L9 20 Z"/>
+  <path d="M22 10 L29 13 L27 24 L19 19"/>
+  <path d="M9 20 L6 28 M19 19 L17 28 M27 24 L29 28"/>
+</svg>
