@@ -25,114 +25,138 @@
 
       <h2>Why</h2>
       <p>
-        Every content team keeps asking the same question, which is what
-        should we post about. Most tools answer it with a topic list and a
-        blank prompt, and the posts that come out sound like everyone else,
-        because nothing in them came from the person whose name is on them.
+        The hardest part of writing on social media is blank page syndrome.
+        What do I write about? Meanwhile most people are saying really
+        valuable things on their calls every week without ever stopping to
+        think that it could be a post. Almost all of it gets lost.
       </p>
       <p>
-        The people I write for already say interesting things every week. They
-        say them on calls, in answers to questions, in the way they explain
-        their work to someone new. Almost all of it gets lost. I wanted a
-        system that starts from what someone actually said, and that can show
-        where every sentence in a post came from.
+        If you just go into Claude and say write me a LinkedIn post, you're
+        going to get a bad LinkedIn post. It's AI slop. What's interesting to
+        me as a marketer is what changes when you do the same thing with a
+        context layer and taste baked into it. So I built a system that
+        starts from what someone actually said on their calls, and where
+        every fact and idea in a post can be traced back to where it came
+        from. There's no hallucination, because everything is retrieved from
+        that context layer.
       </p>
 
       <h2>How it works</h2>
       <ul class="items">
         <li>
-          <strong>One engine, one folder per person</strong>
+          <strong>One engine, one context folder per person</strong>
           <p>The engine is the process, and it never mentions a person.
-          Everything about one person lives in its own folder, which holds
-          their strategy, their voice, and the calls and answers they have
-          given. The test for where something goes is whether a second person
-          would need a different version of it. If they would, it belongs in
-          their folder. Improving a step in the engine improves it for
-          everyone.</p>
+          Everything about one person lives in their own folder, with their
+          strategy, their voice, their calls and their ideas. When I fix a
+          step in the engine, it's fixed for everyone. The same engine writes
+          for LinkedIn and for X.</p>
         </li>
         <li>
-          <strong>Material comes in whole</strong>
-          <p>Recorded calls and written answers are saved word for word, with
-          who said what. Code cuts out the passages worth keeping and checks
-          each one against its source, inside a turn the person actually
-          spoke. Anything doubtful is held for me to look at, never quietly
-          dropped. Something a colleague said on a call can back up a point as
-          evidence, but it never becomes the person's own opinion.</p>
+          <strong>The strategy comes first</strong>
+          <p>For posts to ladder up to a bigger strategy, you have to define
+          what that strategy is. Each person has a written strategy with their
+          goal, their pillars and who they're trying to reach, and every part
+          of it is written as a bet so it can be checked later. The weekly run
+          reads the strategy but isn't allowed to change it. Strategy, voice
+          and whose names can appear stay human decisions.</p>
+        </li>
+        <li>
+          <strong>Calls come in whole</strong>
+          <p>Every call is pulled straight from the recorder, and code checks
+          the saved copy against the original so nothing gets retyped or
+          cleaned up. The person's exact words are cut into short spans with
+          who said them, and each point they made becomes an idea tied to the
+          spans behind it. A reviewer that didn't pull the idea out checks
+          that it's a fair read of what they said. What other people say on a
+          call can back up a point, but it never becomes the person's
+          opinion.</p>
         </li>
         <li>
           <strong>Every claim traces back to a source</strong>
-          <p>Any sentence in a draft that states a fact, a number, a quote or
-          an event cites the passage it rests on. Code checks that the quote
-          is really there and that the number really appears in what was
-          cited. A claim with no source gets cut.</p>
+          <p>Every fact, number and quote in a draft cites the span or the
+          page it came from, and code checks that it's really there. If
+          there's no source, it gets cut. That's how you get provenance
+          instead of hallucination.</p>
         </li>
         <li>
           <strong>An idea has to earn a draft</strong>
-          <p>Before anything gets written, an idea needs two sentences. One
-          says what the reader believes going in and what the post changes.
-          The other is the one claim the post makes, and everything in the
-          draft has to serve it. If the first sentence can't be written, or
-          the only change is that the author seems good at their job, the idea
-          stops there and the reason is logged.</p>
+          <p>Before anything gets written, an idea has to say what the reader
+          believes going in and what they'll believe after, and the whole
+          post has to fit in one sentence backed by the person's own words.
+          If nothing changes for the reader, or it's something everyone
+          already agrees with, it stops there and the reason gets logged.</p>
         </li>
         <li>
-          <strong>Code decides whether a draft is ready to show</strong>
-          <p>Drafts are checked by code, measured against the person's own
-          published posts, so the bar is their writing and not a generic one.
-          The same text always gets the same answer. The model only answers
-          narrow questions, like quoting the sentence in a passage that
-          supports the claim, or saying there isn't one.</p>
+          <strong>Timely news, with a real take</strong>
+          <p>Each week the engine also reads the news from a watch list built
+          around what the readers follow, and pairs a fresh fact with the
+          person's take on it, crediting where the fact came from. I can also
+          bring it a piece of news myself and get a post back right away.</p>
         </li>
         <li>
-          <strong>A weekly run, and I kill what isn't right</strong>
-          <p>Once a week the engine runs for each person and ends with ten
-          drafts. My job is not to approve every line. It is to kill the drafts
-          that aren't right, with one of five reasons. It is not true, it is not my take, it is
-          boring or obvious, it doesn't sound like me, or the timing is wrong. Each
-          reason points at a different part of the system to fix. A comment
-          that states a writing rule goes into that person's voice file, so
-          nobody has to say it twice.</p>
+          <strong>Every draft gets checked twice</strong>
+          <p>Code checks each draft first, measured against the person's own
+          posts, so the bar is their writing and not a generic one. Then a
+          separate critic that never saw the drafting reads it like an editor
+          and ships it, sends it back with a named fix, or kills it. If a
+          draft still needs a fix after two rounds, it comes to me with the
+          fix listed instead of dying.</p>
+        </li>
+        <li>
+          <strong>Ten drafts a week, and I kill what isn't right</strong>
+          <p>Once a week it runs for each person and ends with ten drafts. If
+          one gets killed along the way, it writes another from a different
+          idea until there are ten. You're not going to post all ten, and
+          they're not perfect, but it gives you an extremely good starting
+          point. My job is to kill the ones that aren't right and say why. It
+          isn't true, it isn't my take, it's boring or obvious, it doesn't
+          sound like me, the timing is wrong, or it's off strategy. A kill
+          for not true or not my take retires that whole position, so it
+          doesn't come back.</p>
+        </li>
+        <li>
+          <strong>It learns from what gets posted</strong>
+          <p>What I post, what I edit and what I kill is the learning signal,
+          not the critic's opinion. Anything that got posted rests for four
+          weeks so the weeks don't repeat. The engine pulls in how each post
+          performed and who engaged, and that gets fed back into the next
+          plan.</p>
         </li>
       </ul>
 
       <h2>What I learned</h2>
       <ul class="items">
         <li>
-          <strong>Don't let AI grade AI</strong>
-          <p>An early version had a second model review every draft before I
-          saw it. It kept passing drafts I rejected, because it was the same
-          kind of model as the one that wrote them, so it shared the same
-          taste. When I tested a model as a judge against my own past
-          decisions, it agreed with me
-          [NUMBER TO CONFIRM: how often the model judge agreed with you].
-          So the judgment moved to code and to me. Humans set the strategy,
-          code does the checking, and the AI makes as few judgment calls as
-          possible.</p>
+          <strong>Small pieces lose their meaning</strong>
+          <p>The first version pieced together so many small sections of a
+          transcript that it was Frankensteining posts that didn't really make
+          sense. The learning was that when you break apart a transcript, you
+          have to understand what's wrapping the insight. In an interview
+          that's really just the question and the answer, fully captured.</p>
         </li>
         <li>
           <strong>The idea has to come from the person</strong>
-          <p>Drafts built from ideas the system picked out of transcripts on
-          its own were rejected on every count. The posts that worked started
-          with the person talking about something they believed. Now material
-          is pulled to support a claim someone has made, not gathered around a
-          topic, so a passage that is on topic but doesn't back the claim
-          stays out.</p>
+          <p>Drafts built from ideas the system picked out on its own didn't
+          work. The ones that worked started with the person talking about
+          something they actually believe. So the run judges an idea by what
+          it argues, not by which call it came from, and a span that's on
+          topic but doesn't back the point stays out.</p>
         </li>
         <li>
-          <strong>Small pieces lose their meaning</strong>
-          <p>Stitching short fragments of transcript together made posts that
-          didn't make sense. The fix was to keep the question that drew an
-          answer out, the whole answer, and a little of what came just before
-          it. That unit is now the smallest thing a draft is allowed to draw
-          from.</p>
+          <strong>Examples beat rules</strong>
+          <p>I wrote a whole rulebook for what a good post looks like. Then I
+          ran a blind test, and a writer that only had good examples, my voice
+          file and my own posts beat the one with the rulebook. So now the
+          writer works from examples, and the rules are there to check the
+          draft afterward.</p>
         </li>
         <li>
           <strong>Code can't tell interesting from dull</strong>
           <p>The checks are good at catching a draft that reads like a
           cleaned-up transcript, with long paragraphs, filler and nothing
           specific. They can't tell an interesting post from a boring one.
-          That has to be settled before any drafting starts, by the idea and
-          the one claim it makes.</p>
+          That's taste, and it has to be settled before any drafting starts,
+          by the idea and what it changes for the reader.</p>
         </li>
       </ul>
     </section>
