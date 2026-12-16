@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A content engine — Rachel Lindauer</title>
+  <link rel="stylesheet" href="../style.css">
+  <meta name="description" content="A system that finds what someone should post about in what they have already said, and checks every claim against a source.">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <!-- How the page looks when the link is shared on LinkedIn, Slack or iMessage -->
+  <meta property="og:title" content="A content engine">
+  <meta property="og:description" content="A system that finds what someone should post about in what they have already said, and checks every claim against a source.">
+  <meta property="og:url" content="https://rachellindauer.github.io/building/content-engine.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Rachel Lindauer">
+  <meta name="twitter:card" content="summary">
+</head>
+<body>
+
+  <main>
+    <p><a href="../index.html">&larr; back</a></p>
+
+    <section>
+      <h1>A content engine</h1>
+
+      <h2>Why</h2>
+      <p>
+        Every content team keeps asking the same question, which is what
+        should we post about. Most tools answer it with a topic list and a
+        blank prompt, and the posts that come out sound like everyone else,
+        because nothing in them came from the person whose name is on them.
+      </p>
+      <p>
+        The people I write for already say interesting things every week. They
+        say them on calls, in answers to questions, in the way they explain
+        their work to someone new. Almost all of it gets lost. I wanted a
+        system that starts from what someone actually said, and that can show
+        where every sentence in a post came from.
+      </p>
+
+      <h2>How it works</h2>
+      <ul class="items">
+        <li>
+          <strong>One engine, one folder per person</strong>
+          <p>The engine is the process, and it never mentions a person.
+          Everything about one person lives in its own folder, which holds
+          their strategy, their voice, and the calls and answers they have
+          given. The test for where something goes is whether a second person
+          would need a different version of it. If they would, it belongs in
+          their folder. Improving a step in the engine improves it for
+          everyone.</p>
+        </li>
+        <li>
+          <strong>Material comes in whole</strong>
+          <p>Recorded calls and written answers are saved word for word, with
+          who said what. Code cuts out the passages worth keeping and checks
+          each one against its source, inside a turn the person actually
+          spoke. Anything doubtful is held for me to look at, never quietly
+          dropped. Something a colleague said on a call can back up a point as
+          evidence, but it never becomes the person's own opinion.</p>
+        </li>
+        <li>
+          <strong>Every claim traces back to a source</strong>
+          <p>Any sentence in a draft that states a fact, a number, a quote or
+          an event cites the passage it rests on. Code checks that the quote
+          is really there and that the number really appears in what was
+          cited. A claim with no source gets cut.</p>
+        </li>
+        <li>
+          <strong>An idea has to earn a draft</strong>
+          <p>Before anything gets written, an idea needs two sentences. One
+          says what the reader believes going in and what the post changes.
+          The other is the one claim the post makes, and everything in the
+          draft has to serve it. If the first sentence can't be written, or
+          the only change is that the author seems good at their job, the idea
+          stops there and the reason is logged.</p>
+        </li>
+        <li>
+          <strong>Code decides whether a draft is ready to show</strong>
+          <p>Drafts are checked by code, measured against the person's own
+          published posts, so the bar is their writing and not a generic one.
+          The same text always gets the same answer. The model only answers
+          narrow questions, like quoting the sentence in a passage that
+          supports the claim, or saying there isn't one.</p>
+        </li>
+        <li>
+          <strong>A weekly run, and I kill what isn't right</strong>
+          <p>Once a week the engine runs for each person and ends with ten
+          drafts. My job is not to approve every line. It is to kill the drafts
+          that aren't right, with one of five reasons. It is not true, it is not my take, it is
+          boring or obvious, it doesn't sound like me, or the timing is wrong. Each
+          reason points at a different part of the system to fix. A comment
+          that states a writing rule goes into that person's voice file, so
+          nobody has to say it twice.</p>
+        </li>
+      </ul>
+
+      <h2>What I learned</h2>
+      <ul class="items">
+        <li>
+          <strong>Don't let AI grade AI</strong>
+          <p>An early version had a second model review every draft before I
+          saw it. It kept passing drafts I rejected, because it was the same
+          kind of model as the one that wrote them, so it shared the same
+          taste. When I tested a model as a judge against my own past
+          decisions, it agreed with me
+          [NUMBER TO CONFIRM: how often the model judge agreed with you].
+          So the judgment moved to code and to me. Humans set the strategy,
+          code does the checking, and the AI makes as few judgment calls as
+          possible.</p>
+        </li>
+        <li>
+          <strong>The idea has to come from the person</strong>
+          <p>Drafts built from ideas the system picked out of transcripts on
+          its own were rejected on every count. The posts that worked started
+          with the person talking about something they believed. Now material
+          is pulled to support a claim someone has made, not gathered around a
+          topic, so a passage that is on topic but doesn't back the claim
+          stays out.</p>
+        </li>
+        <li>
+          <strong>Small pieces lose their meaning</strong>
+          <p>Stitching short fragments of transcript together made posts that
+          didn't make sense. The fix was to keep the question that drew an
+          answer out, the whole answer, and a little of what came just before
+          it. That unit is now the smallest thing a draft is allowed to draw
+          from.</p>
+        </li>
+        <li>
+          <strong>Code can't tell interesting from dull</strong>
+          <p>The checks are good at catching a draft that reads like a
+          cleaned-up transcript, with long paragraphs, filler and nothing
+          specific. They can't tell an interesting post from a boring one.
+          That has to be settled before any drafting starts, by the idea and
+          the one claim it makes.</p>
+        </li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer>
+    <p class="quiet"><a href="../index.html">rachellindauer</a></p>
+  </footer>
+
+  <script src="../motion.js"></script>
+</body>
+</html>
